@@ -1,0 +1,4 @@
+student management 
+name = Chandana
+usn = ooooo
+branch = cse
